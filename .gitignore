@@ -1,0 +1,4 @@
+build/
+*.o
+cache_sim
+cache_tests
